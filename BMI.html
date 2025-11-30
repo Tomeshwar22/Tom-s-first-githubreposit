@@ -1,0 +1,33 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h1>HEALTH CHECK</h1>
+        <div class="container">
+        <H1>BMI calculator</H1>
+        <link rel="stylesheet" href="BMI1.css">
+        <img src="BMI (2).jpeg"><br><br>
+         &nbsp;<label for="height">Height</label>
+        <input type="number" id="heightValue" placeholder="Enter height" required>
+        <select id="heightUnit">
+            <option value="m">Meters</option>
+            <option value="ft">Feet</option>
+
+        </select>
+        <br><br>
+        <label for="weight">Weight</label>
+        <input id="weightValue" type="number" placeholder="Enter Weight" required>
+        <select id="weightUnit">
+            <option value="kg">Killogram</option>
+            <option value="lb">Pounds</option>
+        </select><br><br>
+        &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;<button onclick="calculateBMI()">CalculateBMI</button>
+        <p id="result"></p>
+        </div>
+
+    </body>
+    <script src="BMI.js">
+
+    </script>
+</html>
